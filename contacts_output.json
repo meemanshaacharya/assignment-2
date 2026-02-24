@@ -1,0 +1,12 @@
+{
+    "emails": [
+        "charlie@yahoo.com",
+        "daisy@mail.com",
+        "alice@gmail.com"
+    ],
+    "contacts": [
+        "Alice",
+        "Daisy",
+        "Alice"
+    ]
+}

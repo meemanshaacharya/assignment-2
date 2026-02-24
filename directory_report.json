@@ -1,0 +1,127 @@
+[
+    {
+        "File Path": "D:\\assignment-2\\assignment.ipynb",
+        "File Size": 12055,
+        "Modified Time": 1771848055.081755
+    },
+    {
+        "File Path": "D:\\assignment-2\\clean_file.csv",
+        "File Size": 85,
+        "Modified Time": 1771680407.373863
+    },
+    {
+        "File Path": "D:\\assignment-2\\contacts_output.json",
+        "File Size": 192,
+        "Modified Time": 1771675577.0764678
+    },
+    {
+        "File Path": "D:\\assignment-2\\csv_summary.csv",
+        "File Size": 2096,
+        "Modified Time": 1771665933.855188
+    },
+    {
+        "File Path": "D:\\assignment-2\\directory_report.json",
+        "File Size": 3868,
+        "Modified Time": 1771847773.0681374
+    },
+    {
+        "File Path": "D:\\assignment-2\\inventory_changes.json",
+        "File Size": 218,
+        "Modified Time": 1771783379.3371344
+    },
+    {
+        "File Path": "D:\\assignment-2\\json_summary.json",
+        "File Size": 41,
+        "Modified Time": 1771665933.8484073
+    },
+    {
+        "File Path": "D:\\assignment-2\\new_credentials.csv",
+        "File Size": 203,
+        "Modified Time": 1771773279.0311966
+    },
+    {
+        "File Path": "D:\\assignment-2\\report_file.json",
+        "File Size": 20,
+        "Modified Time": 1771680407.373863
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\contacts.txt",
+        "File Size": 206,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\credentials.csv",
+        "File Size": 159,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\inventory_t1.csv",
+        "File Size": 47,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\inventory_t2.csv",
+        "File Size": 46,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\raw_dump.txt",
+        "File Size": 161,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\students_raw.csv",
+        "File Size": 74,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\users.json",
+        "File Size": 29627,
+        "Modified Time": 1771682884.1937785
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\json_data\\data1.json",
+        "File Size": 61,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\json_data\\data2.json",
+        "File Size": 47,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\logs\\app1.log",
+        "File Size": 1822,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\logs\\app2.log",
+        "File Size": 1782,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\sample_dir\\a.txt",
+        "File Size": 74,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\sample_dir\\b.log",
+        "File Size": 74,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\sample_dir\\subdir\\c.csv",
+        "File Size": 74,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\texts\\doc1.txt",
+        "File Size": 91,
+        "Modified Time": 1770619816.0
+    },
+    {
+        "File Path": "D:\\assignment-2\\assignment_data\\texts\\doc2.txt",
+        "File Size": 39,
+        "Modified Time": 1770619816.0
+    }
+]

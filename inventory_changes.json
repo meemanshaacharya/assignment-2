@@ -1,0 +1,14 @@
+{
+    "added": {
+        "grape": 15
+    },
+    "changed": {
+        "apple": {
+            "old_quantity": 50,
+            "new_quantity": 45
+        }
+    },
+    "removed": {
+        "orange": 20
+    }
+}
